@@ -1,4 +1,4 @@
-# 🧠 Ajay's DSA Notes Intelligence System
+# DSA Notes Intelligence System
 
 A complete Personal Document Intelligence system built specifically for Data Structures and Algorithms notes. Chat with your DSA notes using advanced RAG (Retrieval-Augmented Generation) powered by Google Gemini and Pinecone.
 
